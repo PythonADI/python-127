@@ -31,6 +31,7 @@ from users.views import (
 from social.views import (
     blog_view,
     friends_view,
+    comment_on_post,
 )
 
 urlpatterns = [
@@ -39,7 +40,8 @@ urlpatterns = [
     path('about-us/', about_view, name="about-us"),
     path('products/<slug:slug>/', product_detail_view, name='product_detail'),
 
-    path('blog/', blog_view, name="test"),
+    path('blog/', blog_view, name="blog"),
+    path('comment/create/', comment_on_post, name="comment_on_post"),
     path('friends/', friends_view),
     
     # path('login/', login_view),
