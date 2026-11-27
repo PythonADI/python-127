@@ -33,6 +33,13 @@
                     value="{{ request.GET.q }}">
                     <button class="btn btn-accent" type="submit">Search</button>
                 </form>
+                {% if request.user.is_authenticated %}
+                    {{ request.user }}
+                    <form method="POST" action="{% url 'logout' %}">
+                        {% csrf_token %}
+                        <button>log out</button>
+                    </form>
+                {% endif %}
             </div>
         </div>
     </nav>

@@ -18,6 +18,7 @@ from django.contrib import admin
 from django.urls import path
 from django.conf.urls.static import static
 from django.conf import settings
+from django.contrib.auth.views import LoginView, LogoutView
 from core.views import (
     home_view,
     about_view,
@@ -32,7 +33,6 @@ from social.views import (
     friends_view,
 )
 
-
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', home_view, name="home"),
@@ -42,6 +42,7 @@ urlpatterns = [
     path('blog/', blog_view, name="test"),
     path('friends/', friends_view),
     
-    path('login/', login_view),
-    path('logout/', logout_view),
+    # path('login/', login_view),
+    path("login/", LoginView.as_view(template_name="login.html"), name="login"),
+    path('logout/', LogoutView.as_view(), name="logout"),
 ]
