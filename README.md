@@ -28,6 +28,10 @@ separate homework repo submitted via Pull Request.
 | 11 | — | — | — |
 | 12 | [Workshop 12](docs/workshop_12.md) | [Slides](presentations/Workshop%2012.html) | — |
 
+## Final project
+
+See [docs/final_project.md](docs/final_project.md) for the requirements and grading.
+
 ## Resources
 
 See [docs/resources.md](docs/resources.md) for recommended reading.
